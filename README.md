@@ -17,6 +17,25 @@
 
 </div>
 
+## Software developer & technology educator
+
+I build practical software systems at the intersection of **AI-assisted development, multimodal automation, and education**. My work spans Python video production pipelines, full-stack learning platforms, and the exploration of AI coding-agent workflows.
+
+### Selected work
+
+| Project | Focus | Evidence |
+| --- | --- | --- |
+| Video Automation Pipeline | Multilingual short-form video generation, factual and editorial review, visual validation, synchronized narration and FFmpeg rendering | [Technical case study](https://renee-cruz-portfolio-ten.vercel.app/projetos/video-automation-pipeline) |
+| Enigma Cursos | Programming education, learning paths, assessment, gamification and role-based access | [Live website](https://enigmacursos.pt) · [Technical case study](https://renee-cruz-portfolio-ten.vercel.app/projetos/enigma-cursos) |
+| Public programming projects | Practical implementations, teaching resources and software experiments | [GitHub repositories](https://github.com/reneecruzpt?tab=repositories) |
+
+My engineering interests include provider-independent AI integrations, reliable agent workflows, reproducible testing, and human oversight of automated systems. I also teach programming, AI and game design.
+
+**Languages:** Portuguese, English (project documentation).  
+**Portfolio:** [Project case studies](https://renee-cruz-portfolio-ten.vercel.app)
+
+---
+
 ### 👨‍💻 Sobre Mim
 
 - 🎓 **Atuação Atual:** Formador na **Algorithmics Almada**, lecionando turmas de **Inteligência Artificial**, **Design de Jogos** e **Programação**.
