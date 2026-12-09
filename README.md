@@ -25,9 +25,12 @@ I build practical software systems at the intersection of **AI-assisted developm
 
 | Project | Focus | Evidence |
 | --- | --- | --- |
-| Video Automation Pipeline | Multilingual short-form video generation, factual and editorial review, visual validation, synchronized narration and FFmpeg rendering | [Technical case study](https://renee-cruz-portfolio-ten.vercel.app/projetos/video-automation-pipeline) |
+| **AI Video Pipeline (open source)** | Offline-first multilingual video pipeline with an optional Grok/xAI provider, timed captions, FFmpeg rendering and provenance tracking; AGPL-3.0-only | [Source code](https://github.com/reneecruzpt/ai-video-pipeline) · [Pre-release](https://github.com/reneecruzpt/ai-video-pipeline/releases/tag/v0.2.1rc1) |
+| Video Automation Pipeline (private predecessor) | Multilingual short-form video production, factual and editorial review, visual validation and synchronized narration | [Technical case study](https://renee-cruz-portfolio-ten.vercel.app/projetos/video-automation-pipeline) |
 | Enigma Cursos | Programming education, learning paths, assessment, gamification and role-based access | [Live website](https://enigmacursos.pt) · [Technical case study](https://renee-cruz-portfolio-ten.vercel.app/projetos/enigma-cursos) |
 | Public programming projects | Practical implementations, teaching resources and software experiments | [GitHub repositories](https://github.com/reneecruzpt?tab=repositories) |
+
+The public AI Video Pipeline is a selective, independently maintained edition of my private V15 project. Its offline demo and automated tests pass on Windows and Ubuntu with Python 3.11–3.13; live xAI and Edge TTS integrations are implemented but have only been tested with mocks. [CI results](https://github.com/reneecruzpt/ai-video-pipeline/actions/runs/48364430730).
 
 My engineering interests include provider-independent AI integrations, reliable agent workflows, reproducible testing, and human oversight of automated systems. I also teach programming, AI and game design.
 
@@ -46,6 +49,8 @@ My engineering interests include provider-independent AI integrations, reliable 
 ---
 
 ### 🚀 Projetos em Destaque
+
+**[AI Video Pipeline](https://github.com/reneecruzpt/ai-video-pipeline) — Open source (AGPL-3.0-only).** Edição independente derivada seletivamente do pipeline privado V15, com integração opcional Grok/xAI, regionalização em três idiomas, legendas temporizadas, renderização FFmpeg e manifesto de proveniência. A demonstração offline foi validada em Windows e Ubuntu; as integrações externas foram testadas com mocks. [Primeira pre-release](https://github.com/reneecruzpt/ai-video-pipeline/releases/tag/v0.2.1rc1).
 
 <table>
   <tr>
